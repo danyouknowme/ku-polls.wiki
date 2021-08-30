@@ -1,4 +1,4 @@
-# KU Polls Wiki
+# KU Polls Project Wiki
 
 [[Vision Statement]]<br>
 [[Requirements]]
