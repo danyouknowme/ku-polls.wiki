@@ -1,3 +1,3 @@
-## Goal
+## Goals
 ## Features
 ## Acceptance Criteria
